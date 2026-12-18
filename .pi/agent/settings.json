@@ -1,10 +1,39 @@
 {
-  "lastChangelogVersion": "0.74.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "lmstudio",
-  "defaultModel": "qwen3.6-35b-a3b",
+  "defaultModel": "qwen3.6-35b-a3b-mtp",
   "packages": [
     "npm:@tmustier/pi-agent-guidance",
-    "npm:pi-web-access",
-    "npm:context-mode"
-  ]
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-model-sort",
+    "npm:@juicesharp/rpiv-web-tools",
+    "npm:@quintinshaw/pi-dynamic-workflows",
+    "npm:pi-hermes-memory"
+  ],
+  "defaultThinkingLevel": "high",
+  "theme": "dark",
+  "tokenSpeed": {
+    "display": "full"
+  },
+  "treeFilterMode": "default",
+  "doubleEscapeAction": "tree",
+  "defaultProjectTrust": "always",
+  "enabledModels": [
+    "openrouter/openrouter/free",
+    "litellm/qwen4-35b",
+    "litellm/qwen4-35b-nothink",
+    "litellm/qwen3.8-27b",
+    "litellm/deepseek-v4.1-flash-1214",
+    "litellm/nemotron-3-ultra-free",
+    "litellm/gemma-4-26b",
+    "openrouter/z-ai/glm-5.3-flash",
+    "openrouter/xiaomi/mimo-v2.6-flash",
+    "openrouter/openai/gpt-6-luna",
+    "openrouter/deepseek/deepseek-v4.1-flash-1017",
+    "opencode/deepseek-v4.1-flash"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@tmustier/pi-agent-guidance\",\"scope\":\"user\"}": "0.1.5"
+  },
+  "hideThinkingBlock": true
 }

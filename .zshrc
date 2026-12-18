@@ -342,3 +342,6 @@ fi
 
 . "$HOME/.local/bin/env"
 eval "$(/Users/racedale/.local/bin/mise activate zsh)"
+
+# Hermes Agent — ensure ~/.local/bin is on PATH
+export PATH="$HOME/.local/bin:$PATH"
